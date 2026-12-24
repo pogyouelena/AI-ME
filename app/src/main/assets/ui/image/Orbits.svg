@@ -1,0 +1,19 @@
+<svg viewBox="0 0 359.593 222.8" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.593262" height="222.800354" fill="none" customFrame="#000000">
+	<defs>
+		<linearGradient id="paint_linear_4" x1="0.752441406" x2="358.338196" y1="0.756347656" y2="0.756347656" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(207,228,243)" offset="0" stop-opacity="0.449999988" />
+			<stop stop-color="rgb(255,255,255)" offset="0.49000001" stop-opacity="1" />
+			<stop stop-color="rgb(162,185,219)" offset="1" stop-opacity="0.699999988" />
+		</linearGradient>
+		<linearGradient id="paint_linear_5" x1="22.3381348" x2="358.587433" y1="32.345459" y2="32.345459" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(207,228,243)" offset="0" stop-opacity="0.449999988" />
+			<stop stop-color="rgb(255,255,255)" offset="0.49000001" stop-opacity="1" />
+			<stop stop-color="rgb(162,185,219)" offset="1" stop-opacity="0.699999988" />
+		</linearGradient>
+	</defs>
+	<g id="02-Orbits">
+		<path id="Back-Arc" d="M22.3382 32.3455C-35.6618 6.34546 32.3382 -8.65454 118.338 7.34546C219.338 23.3455 357.338 76.3455 358.338 110.345" opacity="0.699999988" fill-rule="nonzero" stroke="url(#paint_linear_4)" stroke-linecap="round" stroke-width="1.500000" />
+		<path id="Front-Arc" d="M22.3381 32.3455C53.3381 78.3455 185.338 135.345 282.338 149.345C337.338 158.345 361.338 137.345 358.338 110.345" opacity="0.949999988" fill-rule="nonzero" stroke="url(#paint_linear_5)" stroke-linecap="round" stroke-width="2.000000" />
+		<path id="Outer-Arc" d="M36.3381 164.345C101.338 212.345 246.338 245.345 335.338 202.345" opacity="0.649999976" stroke="rgb(182,202,226)" stroke-linecap="round" stroke-width="1.000000" />
+	</g>
+</svg>

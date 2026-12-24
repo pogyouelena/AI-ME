@@ -1,0 +1,6 @@
+<svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12.000000" height="12.000000" fill="none" customFrame="#000000">
+	<rect id="shopping-cart" width="12.000000" height="12.000000" x="0.000000" y="0.000000" />
+	<circle id="椭圆 2" cx="4" cy="10.5" r="0.5" stroke="rgb(47,107,87)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.000000" />
+	<circle id="椭圆 3" cx="9.5" cy="10.5" r="0.5" stroke="rgb(47,107,87)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.000000" />
+	<path id="矢量 20" d="M1.02502 1.02502L2.02502 1.02502L3.35502 7.23503C3.38737 7.3858 3.45415 7.52705 3.55014 7.64774C3.64613 7.76843 3.76873 7.86529 3.90835 7.93074C4.04798 7.99619 4.20086 8.02846 4.35502 8.02503L9.24502 8.02503C9.39594 8.02478 9.54484 7.99038 9.68058 7.92441C9.81631 7.85843 9.93535 7.76259 10.0288 7.64407C10.1222 7.52554 10.1876 7.38741 10.22 7.24003L11.045 3.52503L2.56002 3.52503" fill-rule="nonzero" stroke="rgb(47,107,87)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.000000" />
+</svg>

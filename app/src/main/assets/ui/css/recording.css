@@ -1,0 +1,342 @@
+/* The source artboard stays full-sized when Android pans or resizes its viewport. */
+#app-viewport {
+  --app-keyboard-inset: 0px;
+  --app-composer-bottom: max(177px, calc(var(--app-keyboard-inset) + 16px));
+  overflow: clip;
+}
+
+.app-typed {
+  bottom: var(--app-composer-bottom);
+  left: 30px;
+  right: 30px;
+}
+
+.app-typed textarea {
+  font-size: 17px;
+  resize: none;
+}
+
+.app-keyboard-open .np-note-overlay {
+  padding-bottom: calc(24px + var(--app-keyboard-inset));
+  padding-top: 24px;
+}
+
+.app-record-list {
+  top: 196px;
+  bottom: max(164px, calc(var(--app-keyboard-inset) + 10px));
+  left: 14px;
+  right: 14px;
+  gap: 14px;
+  padding: 3px 2px 7px;
+}
+
+#app-viewport [data-composer-open] .app-record-list,
+#app-viewport [data-composer-open] .app-chat-list {
+  bottom: calc(var(--app-composer-bottom) + 57px);
+}
+
+.app-record-turn {
+  display: grid;
+  gap: 8px;
+}
+
+.app-record-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #5f5480;
+}
+
+.app-record-me .app-record-profile {
+  justify-content: flex-start;
+  flex-direction: row-reverse;
+  color: #66543f;
+}
+
+.app-record-profile .app-record-avatar,
+.app-record-profile .app-record-name {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.app-record-profile .app-record-avatar {
+  position: relative;
+  width: 71px;
+  height: 73px;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.app-record-me .app-record-avatar {
+  width: 60px;
+  height: 60px;
+}
+
+.app-record-avatar .app-record-avatar-design {
+  top: 0;
+  left: 0;
+}
+
+.app-record-avatar img {
+  display: block;
+  width: 60px;
+  height: 60px;
+  margin: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.app-record-profile .app-record-name {
+  text-align: start;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+
+.app-record-messages {
+  display: grid;
+  gap: 9px;
+}
+
+.app-record-messages:empty {
+  display: none;
+}
+
+.app-record-me .app-record-messages {
+  margin-left: 13%;
+}
+
+.app-record-prompt {
+  color: #284357;
+  background: #faffffc9;
+}
+
+.app-record-keyboard,
+.app-record-status {
+  position: absolute;
+  z-index: 4;
+}
+
+.app-record-keyboard {
+  right: 24px;
+  bottom: 63px;
+  border: 1px solid #fff;
+  border-radius: 16px;
+  background: #faffffbb;
+  color: #37465b;
+  min-height: 44px;
+  min-width: 52px;
+  font: 16px/1.2 Inter-Regular, system-ui, sans-serif;
+}
+
+[data-composer-open] .app-record-keyboard {
+  display: none;
+}
+
+.app-record-status {
+  bottom: 123px;
+  left: 26px;
+  right: 26px;
+  text-align: center;
+  color: #435970;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+.app-keyboard-open .app-record-status {
+  bottom: calc(var(--app-composer-bottom) + 48px);
+}
+
+.app-record-enter {
+  animation: app-record-reveal 205ms var(--slide-ease) var(--message-delay, 0ms) both;
+}
+
+@keyframes app-record-reveal {
+  from { opacity: 0; transform: translateY(9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes app-record-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-record-enter { animation: app-record-fade 130ms linear; }
+}
+
+/* Active microphone visual indicator (click to start, click again to stop) */
+[id="37_256"][aria-pressed="true"] .Pixso-frame-37_263,
+[id="43_294"][aria-pressed="true"] .Pixso-frame-43_296 {
+  background-color: #d94c76 !important;
+  box-shadow: 0 0 0 8px rgba(217, 76, 118, 0.24);
+  animation: app-mic-pulse 1.2s ease-in-out infinite;
+}
+@keyframes app-mic-pulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(217, 76, 118, 0.28); }
+  50% { box-shadow: 0 0 0 12px rgba(217, 76, 118, 0.12); }
+}
+
+.app-review-status {
+  bottom: 136px;
+}
+.app-review-keyboard {
+  position: absolute;
+  z-index: 4;
+  top: 52px;
+  right: 22px;
+  min-height: 36px;
+  padding: 6px 13px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid #fff;
+  color: #2f4659;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(45, 71, 94, 0.12);
+}
+[data-composer-open] .app-review-keyboard {
+  display: none;
+}
+
+.app-voice-turns {
+  display: grid;
+  gap: 14px;
+}
+.app-voice-turn {
+  display: grid;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: box-shadow 150ms ease, background-color 150ms ease;
+}
+.app-voice-turn.is-selected {
+  outline: 2px solid #b84264;
+  background: rgba(255, 237, 242, 0.72);
+}
+.app-voice-turn-head {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+}
+.app-voice-role-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #66543f;
+}
+.app-voice-role-label.is-ai {
+  color: #5f5480;
+}
+.app-voice-turn-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.app-voice-select-label {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 4px;
+  margin-top: 0 !important;
+  font-size: 12px;
+  color: #9e3152;
+  font-weight: 600;
+}
+.app-voice-turn-del {
+  min-height: 28px !important;
+  padding: 3px 10px !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  color: #9e3152 !important;
+  background: rgba(255, 236, 241, 0.92) !important;
+  border: 1px solid rgba(212, 128, 152, 0.5) !important;
+}
+.app-voice-user-bubble {
+  background: #e9f6fc;
+  color: #1f3347;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.app-voice-user-bubble p {
+  margin: 0 !important;
+}
+.app-voice-ai-wrap {
+  display: grid;
+  gap: 6px;
+}
+.app-voice-ai-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.app-voice-mood-pills {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.app-voice-mood-pills small {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+.app-voice-ai-bubble {
+  background: #f5effe;
+  color: #2f264b;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  font-size: 13.5px;
+  line-height: 1.55;
+  display: grid;
+  gap: 7px;
+}
+.app-voice-ai-bubble.is-pending {
+  color: #534878;
+}
+.app-voice-ai-bubble.is-error {
+  background: #fff0f4;
+  color: #842b43;
+}
+.app-voice-reply-section {
+  display: grid;
+  gap: 3px;
+}
+.app-voice-reply-section strong {
+  font-size: 12.5px;
+}
+.app-voice-reply-section p {
+  margin: 0 !important;
+}
+.app-voice-advice-list {
+  margin: 0;
+  padding-left: 16px;
+  list-style: disc;
+  display: grid;
+  gap: 3px;
+}
+.app-voice-err-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+.app-voice-err-actions button {
+  min-height: 32px !important;
+  padding: 4px 11px !important;
+  font-size: 12px !important;
+}
+.app-voice-empty {
+  text-align: center;
+  font-size: 13px;
+  color: #536b7e;
+  padding: 18px 12px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.6);
+}

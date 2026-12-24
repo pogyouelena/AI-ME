@@ -1,0 +1,22 @@
+<svg viewBox="0 0 278 278" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.000000" height="278.000000" fill="none" customFrame="#000000">
+	<defs>
+		<radialGradient id="paint_radial_87" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-208.5,208.5,0,97.3,69.5)">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="0.639999986" />
+			<stop stop-color="rgb(241,250,255)" offset="0.519999981" stop-opacity="0.239999995" />
+			<stop stop-color="rgb(184,204,233)" offset="0.819999993" stop-opacity="0.129999995" />
+			<stop stop-color="rgb(162,183,223)" offset="1" stop-opacity="0.289999992" />
+		</radialGradient>
+		<linearGradient id="paint_linear_6" x1="0" x2="277.999939" y1="0" y2="277.999939" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(255,255,255)" offset="0" stop-opacity="0.980000019" />
+			<stop stop-color="rgb(243,252,255)" offset="0.449999988" stop-opacity="0.720000029" />
+			<stop stop-color="rgb(149,169,207)" offset="1" stop-opacity="0.5" />
+		</linearGradient>
+	</defs>
+	<g id="01-Glass-Planet">
+		<circle id="Glass-Body" cx="139" cy="139" r="139" fill="url(#paint_radial_87)" />
+		<circle id="Glass-Body" cx="139" cy="139" r="139" stroke="url(#paint_linear_6)" stroke-width="2.000000" />
+		<path id="Inner-Highlight" d="M18 122C26 65 67 22 126 6" opacity="0.899999976" stroke="rgb(255,255,255)" stroke-linecap="round" stroke-width="2.300000" />
+		<path id="Reflected-Edge" d="M112 267C169 277 240 240 263 188" opacity="0.75999999" stroke="rgb(219,247,251)" stroke-linecap="round" stroke-width="2.100000" />
+		<path id="Latitudinal-Glow" d="M38 232C92 257.333 156 256.333 230 229" opacity="0.519999981" stroke="rgb(255,255,255)" stroke-linecap="round" stroke-width="1.300000" />
+	</g>
+</svg>

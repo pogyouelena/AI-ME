@@ -1,0 +1,9 @@
+<svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="419.999939" height="420.000000" fill="none" customFrame="#000000">
+	<defs>
+		<radialGradient id="paint_radial_77" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-210,210,0,210,210)">
+			<stop stop-color="rgb(243,207,183)" offset="0" stop-opacity="0.650980413" />
+			<stop stop-color="rgb(243,207,183)" offset="1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<circle id="bg/glow-peach" cx="210" cy="210" r="210" fill="url(#paint_radial_77)" />
+</svg>

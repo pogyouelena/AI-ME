@@ -1,0 +1,7 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48.000000" height="48.000000" fill="none" customFrame="#000000">
+	<g id="Flip-camera">
+		<circle id="Switch-surface" cx="24" cy="24" r="24" fill="rgb(242,249,251)" />
+		<circle id="Switch-surface" cx="24" cy="24" r="24" stroke="rgb(255,255,255)" stroke-width="1.000000" />
+		<path id="Switch-icon" d="M13 21C15.6667 14.3333 20.3333 12.3333 27 15L32 19M32 13L32 19L26 19M35 27C32.3333 33.6667 27.6667 35.6667 21 33L16 29M16 35L16 29L22 29" fill-rule="nonzero" stroke="rgb(73,110,131)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.700000" />
+	</g>
+</svg>

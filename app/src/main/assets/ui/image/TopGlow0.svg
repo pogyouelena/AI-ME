@@ -1,0 +1,9 @@
+<svg viewBox="0 0 164.5 129.231" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.500000" height="129.230774" fill="none" customFrame="#000000">
+	<defs>
+		<radialGradient id="paint_radial_117" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-71.0769,90.475,0,82.25,45.2306)">
+			<stop stop-color="rgb(255,240,186)" offset="0" stop-opacity="0.819999993" />
+			<stop stop-color="rgb(255,240,186)" offset="1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<ellipse id="Top-Glow" rx="82.250000" ry="64.615379" cx="82.25" cy="64.6152573" fill="url(#paint_radial_117)" />
+</svg>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 360" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.000000" height="360.000000" fill="none" customFrame="#000000">
+	<defs>
+		<radialGradient id="paint_radial_90" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-180,180,0,180,180)">
+			<stop stop-color="rgb(198,187,234)" offset="0" stop-opacity="0.721568644" />
+			<stop stop-color="rgb(198,187,234)" offset="1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<circle id="bg/glow-purple" cx="180" cy="180" r="180" fill="url(#paint_radial_90)" />
+</svg>

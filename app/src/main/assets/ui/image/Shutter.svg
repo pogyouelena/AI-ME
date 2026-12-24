@@ -1,0 +1,8 @@
+<svg viewBox="0 0 86 86" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="86.000000" height="86.000000" fill="none" customFrame="#000000">
+	<g id="Shutter">
+		<circle id="Outer-ring" cx="43" cy="43" r="43" fill="rgb(210,226,233)" />
+		<circle id="Outer-ring" cx="43" cy="43" r="43" stroke="rgb(255,255,255)" stroke-width="2.000000" />
+		<circle id="Capture-button" cx="43" cy="43" r="34" fill="rgb(255,255,255)" />
+		<circle id="Capture-button" cx="43" cy="43" r="34" stroke="rgb(157,183,197)" stroke-width="1.000000" />
+	</g>
+</svg>

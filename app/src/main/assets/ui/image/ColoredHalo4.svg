@@ -1,0 +1,11 @@
+<svg viewBox="0 0 81.5 81.5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="81.500000" height="81.500000" fill="none" customFrame="#000000">
+	<defs>
+		<radialGradient id="paint_radial_83" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-40.75,40.75,0,40.75,40.75)">
+			<stop stop-color="rgb(220,119,180)" offset="0" stop-opacity="0.850000024" />
+			<stop stop-color="rgb(220,119,180)" offset="0.550000012" stop-opacity="0.579999983" />
+			<stop stop-color="rgb(220,119,180)" offset="0.75" stop-opacity="0.25999999" />
+			<stop stop-color="rgb(220,119,180)" offset="1" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<circle id="Colored-Halo" cx="40.75" cy="40.75" r="40.75" fill="url(#paint_radial_83)" />
+</svg>

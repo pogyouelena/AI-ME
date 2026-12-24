@@ -1,0 +1,97 @@
+
+@font-face {
+  font-family: 'Inter-Medium';
+  font-style: normal;
+  font-weight: 500;
+  src: url(../font/Inter-Medium_1.otf) format(opentype);
+}
+
+		
+@font-face {
+  font-family: 'Inter-Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../font/Inter-Regular_1.otf) format(opentype);
+}
+
+		
+@font-face {
+  font-family: 'Noto Sans SC-Regular';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url(../font/NotoSansSC-VariableFont_wght_2.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Noto Sans SC-Bold';
+  font-style: normal;
+  font-weight: 100 900;
+  src: url(../font/NotoSansSC-VariableFont_wght_2.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Microsoft YaHei-Bold';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../font/MSYHBD_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Microsoft YaHei-Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../font/MSYH_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Inter-Semi Bold';
+  font-style: normal;
+  font-weight: 600;
+  src: url(../font/Inter-SemiBold_1.otf) format(opentype);
+}
+
+		
+@font-face {
+  font-family: 'Arial-Narrow';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../font/ARIALN_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Arial-Regular';
+  font-style: normal;
+  font-weight: 400;
+  src: url(../font/ARIAL_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Arial-Bold';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../font/ARIALBD 1_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Poppins-Bold';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../font/Poppins-Bold_1.ttf) format(truetype);
+}
+
+		
+@font-face {
+  font-family: 'Inter-Bold';
+  font-style: normal;
+  font-weight: 700;
+  src: url(../font/Inter-Bold_1.otf) format(opentype);
+}
+
+		
